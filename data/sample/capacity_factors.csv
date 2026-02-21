@@ -1,0 +1,16 @@
+region,technology,capacity_factor,cf_variability,resource_quality,notes
+southwest,solar_pv,0.28,0.02,high,Desert Southwest high DNI
+southwest,onshore_wind,0.28,0.05,moderate,Limited onshore sites
+southwest,offshore_wind,0.00,0.00,none,No offshore access
+midwest,solar_pv,0.20,0.04,moderate,Seasonal variation
+midwest,onshore_wind,0.40,0.04,high,Great Plains wind corridor
+midwest,offshore_wind,0.00,0.00,none,No offshore access
+southeast,solar_pv,0.22,0.04,moderate,Afternoon convective clouds
+southeast,onshore_wind,0.22,0.06,low,Limited onshore resource
+southeast,offshore_wind,0.40,0.04,moderate,Atlantic coast potential
+northeast,solar_pv,0.18,0.05,low,Significant seasonal swing
+northeast,onshore_wind,0.32,0.05,moderate,Ridge sites available
+northeast,offshore_wind,0.45,0.03,high,Strong Atlantic offshore resource
+west_coast,solar_pv,0.25,0.03,good,Central Valley strong marine layer on coast
+west_coast,onshore_wind,0.35,0.04,good,Mountain pass sites
+west_coast,offshore_wind,0.42,0.04,good,Pacific floating wind potential
